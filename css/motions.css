@@ -1,0 +1,114 @@
+/* Motion helpers moved from js/scripts.js */
+.reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 550ms cubic-bezier(.2,.8,.2,1), transform 550ms cubic-bezier(.2,.8,.2,1);
+  will-change: opacity, transform;
+}
+.reveal--visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.project-card {
+  transition: transform 220ms ease, box-shadow 220ms ease;
+  will-change: transform;
+}
+.project-card.lift {
+  transform: translateY(-6px) scale(1.01);
+  box-shadow: 0 10px 30px rgba(18, 25, 40, 0.08);
+}
+#toTop {
+  position: fixed;
+  right: 20px;
+  bottom: 24px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: rgba(30,48,243,0.95);
+  color: #fff;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(8px);
+  transition: opacity 260ms ease, transform 260ms ease;
+  z-index: 9999;
+}
+#toTop.visible {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+/* Animated gradient and floating blobs for attractive background motion */
+.animated-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+.animated-bg::before {
+  content: "";
+  position: absolute;
+  inset: -25% -10% -25% -10%;
+  background: linear-gradient(120deg, #ff9a9e 0%, #fecfef 25%, #a18cd1 50%, #8ec5fc 75%, #9be7ff 100%);
+  background-size: 200% 200%;
+  filter: blur(48px) saturate(120%);
+  opacity: 0.55;
+  animation: gradientShift 14s ease infinite;
+}
+
+.animated-bg .blob {
+  position: absolute;
+  display: block;
+  width: 260px;
+  height: 260px;
+  background: radial-gradient(circle at 30% 30%, rgba(255,255,255,0.18), rgba(255,255,255,0) 40%), rgba(255,255,255,0.02);
+  border-radius: 50%;
+  filter: blur(18px);
+  opacity: 0.9;
+  transform: translate3d(0,0,0);
+  will-change: transform, opacity;
+}
+.animated-bg .blob.b1 { left: 8%; top: 12%; background: rgba(255,183,197,0.14); width: 320px; height: 320px; }
+.animated-bg .blob.b2 { right: 6%; top: 4%; background: rgba(156,195,255,0.12); width: 260px; height: 260px; }
+.animated-bg .blob.b3 { left: 30%; bottom: 6%; background: rgba(161,140,209,0.12); width: 380px; height: 380px; }
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Gentle bobbing for blobs */
+@keyframes blobFloat {
+  0% { transform: translateY(0) translateX(0) scale(1); }
+  50% { transform: translateY(-12px) translateX(6px) scale(1.02); }
+  100% { transform: translateY(0) translateX(0) scale(1); }
+}
+.animated-bg .blob { animation: blobFloat 8s ease-in-out infinite; }
+
+/* Graphics / illustration helpers */
+.graphic-illustration {
+  position: relative;
+  width: 100%;
+  max-width: 980px;
+  margin: 0 auto 1.25rem;
+  z-index: 1; /* in front of animated-bg */
+  pointer-events: none;
+}
+.graphic-illustration svg { width: 100%; height: auto; display: block; }
+
+/* small gentle motion for inline illustrations */
+@keyframes floatTilt {
+  0% { transform: translateY(0) rotate(-0.25deg); }
+  50% { transform: translateY(-8px) rotate(0.25deg); }
+  100% { transform: translateY(0) rotate(-0.25deg); }
+}
+.graphic-illustration .illustration-root { transform-origin: 50% 50%; animation: floatTilt 9s ease-in-out infinite; }
+
+/* icon next to project headings */
+.project-icon { width: 44px; height: 44px; vertical-align: middle; margin-right: 0.75rem; flex: 0 0 44px; }
+.project-heading { display: flex; align-items: center; gap: .6rem; }
+
