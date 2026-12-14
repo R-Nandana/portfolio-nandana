@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#11172d"/><stop offset=".6" stop-color="#20234d"/><stop offset="1" stop-color="#393767"/></linearGradient><linearGradient id="signal" x2="1"><stop stop-color="#55c5ed"/><stop offset="1" stop-color="#b18aff"/></linearGradient></defs>
+  <rect width="960" height="600" fill="url(#bg)"/>
+  <circle cx="753" cy="176" r="162" fill="#9983e6" opacity=".1"/><circle cx="753" cy="176" r="108" fill="none" stroke="#b7a1f5" stroke-opacity=".23"/><circle cx="753" cy="176" r="68" fill="none" stroke="#b7a1f5" stroke-opacity=".22"/>
+  <g fill="#d5defa" opacity=".6"><circle cx="140" cy="103" r="2"/><circle cx="242" cy="175" r="1.5"/><circle cx="556" cy="83" r="2"/><circle cx="665" cy="279" r="1.5"/><circle cx="857" cy="327" r="2"/><circle cx="456" cy="281" r="1.5"/><circle cx="320" cy="92" r="1.5"/><circle cx="894" cy="112" r="1.5"/></g>
+  <rect x="95" y="73" width="770" height="454" rx="20" fill="#111a2d" fill-opacity=".88" stroke="#7283b8" stroke-opacity=".4"/>
+  <path d="M95 93a20 20 0 0 1 20-20h730a20 20 0 0 1 20 20v46H95z" fill="#1a2540"/>
+  <circle cx="129" cy="106" r="8" fill="#8e82ec"/><text x="151" y="112" fill="#eef1fd" font-family="Arial,sans-serif" font-size="17" font-weight="700">MissionMind</text>
+  <text x="669" y="108" fill="#929fbe" font-family="Arial,sans-serif" font-size="10" letter-spacing="1">OBSERVATION ANALYSIS</text>
+  <rect x="127" y="165" width="382" height="318" rx="13" fill="#19243a" stroke="#50617e" stroke-opacity=".45"/>
+  <text x="153" y="199" fill="#899abe" font-family="Arial,sans-serif" font-size="10" letter-spacing="1">PERSEVERANCE · MEDA</text>
+  <text x="153" y="232" fill="#f0f2fb" font-family="Arial,sans-serif" font-size="19" font-weight="700">Unusual pressure reading</text>
+  <text x="153" y="254" fill="#9caac2" font-family="Arial,sans-serif" font-size="11">Sol 074 · Jezero Crater</text>
+  <rect x="153" y="278" width="330" height="113" rx="8" fill="#121b2c"/>
+  <path d="M165 364h307M165 331h307M165 299h307" stroke="#33435f"/>
+  <path d="m167 346 36-5 29 8 33-11 29 4 31-23 31 8 32-4 30-27 31 9 23-18" fill="none" stroke="url(#signal)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M418 294v94" stroke="#e59d7b" stroke-width="1.5" stroke-dasharray="4 5"/><circle cx="418" cy="298" r="5" fill="#efa680"/>
+  <text x="153" y="425" fill="#92a2ba" font-family="Arial,sans-serif" font-size="10">OBSERVATION CONTEXT</text>
+  <rect x="153" y="440" width="9" height="9" rx="4" fill="#81a5ef"/><text x="170" y="449" fill="#c4cee2" font-family="Arial,sans-serif" font-size="10">Pressure variation outside recent baseline</text>
+  <rect x="535" y="165" width="298" height="142" rx="13" fill="#202744" stroke="#62679e" stroke-opacity=".4"/>
+  <text x="561" y="197" fill="#a2add0" font-family="Arial,sans-serif" font-size="10" letter-spacing="1">ANOMALY SCORE</text>
+  <text x="561" y="247" fill="#f0f1fb" font-family="Arial,sans-serif" font-size="35" font-weight="700">0.78</text><rect x="681" y="225" width="114" height="24" rx="12" fill="#453d71"/><text x="701" y="241" fill="#c8b4ff" font-family="Arial,sans-serif" font-size="9">REVIEW SIGNAL</text>
+  <rect x="561" y="270" width="244" height="5" rx="3" fill="#394467"/><rect x="561" y="270" width="180" height="5" rx="3" fill="url(#signal)"/>
+  <rect x="535" y="325" width="298" height="158" rx="13" fill="#202744" stroke="#62679e" stroke-opacity=".4"/>
+  <text x="561" y="358" fill="#a2add0" font-family="Arial,sans-serif" font-size="10" letter-spacing="1">EVIDENCE NOTES</text>
+  <circle cx="567" cy="388" r="4" fill="#70ccea"/><text x="581" y="392" fill="#e1e7f5" font-family="Arial,sans-serif" font-size="11">Historical observations matched</text>
+  <circle cx="567" cy="419" r="4" fill="#ad8cf2"/><text x="581" y="423" fill="#e1e7f5" font-family="Arial,sans-serif" font-size="11">Related mission records found</text>
+  <circle cx="567" cy="450" r="4" fill="#78d3b2"/><text x="581" y="454" fill="#e1e7f5" font-family="Arial,sans-serif" font-size="11">Sources attached to explanation</text>
+</svg>

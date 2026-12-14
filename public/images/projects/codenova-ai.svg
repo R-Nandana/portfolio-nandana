@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101a30"/><stop offset="1" stop-color="#282350"/></linearGradient>
+    <linearGradient id="accent"><stop stop-color="#40c6ef"/><stop offset="1" stop-color="#a77bf2"/></linearGradient>
+  </defs>
+  <rect width="960" height="600" fill="url(#bg)"/>
+  <circle cx="778" cy="126" r="170" fill="#745cde" opacity=".1"/>
+  <rect x="110" y="78" width="740" height="444" rx="22" fill="#101827" stroke="#64748b" stroke-opacity=".3"/>
+  <path d="M110 100a22 22 0 0 1 22-22h696a22 22 0 0 1 22 22v42H110z" fill="#172235"/>
+  <circle cx="140" cy="111" r="6" fill="#f28a9e"/><circle cx="161" cy="111" r="6" fill="#e7bd72"/><circle cx="182" cy="111" r="6" fill="#64d4a6"/>
+  <text x="222" y="117" fill="#e7edf9" font-family="Arial,sans-serif" font-size="17" font-weight="700">codenova</text>
+  <text x="716" y="117" fill="#8796b0" font-family="Arial,sans-serif" font-size="12">LEARN  ·  BUILD  ·  GROW</text>
+  <rect x="140" y="169" width="186" height="320" rx="12" fill="#151f31"/>
+  <text x="163" y="205" fill="#74829b" font-family="Arial,sans-serif" font-size="11" letter-spacing="2">YOUR SPACE</text>
+  <rect x="158" y="226" width="150" height="38" rx="8" fill="#29314d"/><circle cx="177" cy="245" r="5" fill="#5bd0f3"/><text x="192" y="249" fill="#d8e5fa" font-family="Arial,sans-serif" font-size="12">Learning path</text>
+  <text x="190" y="296" fill="#9aa7bd" font-family="Arial,sans-serif" font-size="12">Projects</text><text x="190" y="334" fill="#9aa7bd" font-family="Arial,sans-serif" font-size="12">Code explorer</text><text x="190" y="372" fill="#9aa7bd" font-family="Arial,sans-serif" font-size="12">Interview prep</text>
+  <rect x="352" y="169" width="458" height="176" rx="12" fill="#19263a" stroke="#6a7a96" stroke-opacity=".2"/>
+  <text x="378" y="204" fill="#9eadd0" font-family="Arial,sans-serif" font-size="12" letter-spacing="1">TODAY'S CHALLENGE</text>
+  <text x="378" y="239" fill="#f2f5fc" font-family="Arial,sans-serif" font-size="20" font-weight="700">Build a word counter</text>
+  <text x="378" y="265" fill="#a1aec5" font-family="Arial,sans-serif" font-size="12">Practice strings, loops, and clear problem solving.</text>
+  <rect x="378" y="292" width="130" height="32" rx="8" fill="url(#accent)"/><text x="402" y="312" fill="#101827" font-family="Arial,sans-serif" font-size="11" font-weight="700">Continue learning</text>
+  <rect x="352" y="366" width="276" height="123" rx="12" fill="#111a29" stroke="#66768f" stroke-opacity=".2"/>
+  <text x="373" y="394" fill="#8091ad" font-family="monospace" font-size="11">01  function countWords(text) {'{'}</text>
+  <text x="373" y="418" fill="#7bc8f2" font-family="monospace" font-size="11">02    return text.trim().split(/\s+/).length;</text>
+  <text x="373" y="442" fill="#c294f2" font-family="monospace" font-size="11">03  {'}'}</text>
+  <rect x="645" y="366" width="165" height="123" rx="12" fill="#202541"/>
+  <circle cx="704" cy="420" r="29" fill="none" stroke="#42516d" stroke-width="7"/><path d="M704 391a29 29 0 0 1 28 22" fill="none" stroke="url(#accent)" stroke-width="7" stroke-linecap="round"/>
+  <text x="746" y="414" fill="#e6edfc" font-family="Arial,sans-serif" font-size="12" font-weight="700">4 day</text><text x="746" y="433" fill="#8c9bb5" font-family="Arial,sans-serif" font-size="10">learning streak</text>
+</svg>
