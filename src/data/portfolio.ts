@@ -18,7 +18,7 @@ export const profile = {
   github: 'https://github.com/R-Nandana',
   linkedin: 'https://www.linkedin.com/in/r-nandana-740724326/',
   email: '',
-  image: '/images/profile.jpg',
+  image: '/images/profile.webp',
   resume: '/resume/Nandana_R_Resume.pdf',
 }
 

@@ -22,7 +22,7 @@ public/resume stores the downloadable resume.
 
 - Update the profile, social links, skills, and project content in src/data/portfolio.ts.
 - Add an email address to profile.email to enable the contact form's mailto action.
-- Replace public/images/profile.jpg and public/resume/Nandana_R_Resume.pdf with current assets.
+- Replace public/images/profile.webp and public/resume/Nandana_R_Resume.pdf with current assets.
 - Add project screenshots and creative work under public/images/ and update the project and gallery data.
 - Add verified case study details only after checking the corresponding repository.
 - Add Markdown files under src/content/blog with a first-level heading for the article title. Articles appear in the journal automatically and render with GitHub-flavored Markdown support.
