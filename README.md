@@ -25,6 +25,7 @@ public/resume stores the downloadable resume.
 - Replace public/images/profile.jpg and public/resume/Nandana_R_Resume.pdf with current assets.
 - Add project screenshots and creative work under public/images/ and update the project and gallery data.
 - Add verified case study details only after checking the corresponding repository.
+- Add Markdown files under src/content/blog with a first-level heading for the article title. Articles appear in the journal automatically and render with GitHub-flavored Markdown support.
 - Replace the example domain in public/sitemap.xml before deployment.
 - Theme preference is stored in local storage. The UI supports dark and light palettes.
 

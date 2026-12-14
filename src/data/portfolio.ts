@@ -6,6 +6,15 @@ export const profile = {
   degree: 'Integrated M.Sc. Decision and Computing Sciences',
   year: 'Third year',
   location: 'Coimbatore, Tamil Nadu, India',
+  availability: 'Open to internship opportunities',
+  greeting: 'Hey there, I’m',
+  heroDescription: 'I build intelligent software and meaningful digital experiences. Curious about the space where technology, data and creativity meet.',
+  aboutHeading: 'Building useful things, with room for wonder.',
+  aboutParagraphs: [
+    'I’m a third-year Decision and Computing Sciences student at CIT. I enjoy turning ideas into practical software, exploring intelligent systems, and learning through the process of making.',
+    'Outside code, I’m drawn to photography, video editing and visual design. They shape how I think about the experiences I build.',
+  ],
+  personalNote: 'Good technology should feel thoughtful, useful, and a little bit delightful.',
   github: 'https://github.com/R-Nandana',
   linkedin: 'https://www.linkedin.com/in/r-nandana-740724326/',
   email: '',
@@ -36,14 +45,40 @@ export const projects: Project[] = [
 ]
 
 export const skillGroups = [
-  { title: 'Programming', skills: ['Python', 'C', 'Java', 'JavaScript', 'TypeScript', 'SQL'] },
+  { title: 'Programming', skills: ['Python', 'C', 'Java', 'JavaScript', 'SQL'] },
   { title: 'Frontend', skills: ['HTML', 'CSS', 'React', 'Tailwind CSS', 'Vite'] },
   { title: 'Backend', skills: ['FastAPI', 'Node.js', 'Express.js', 'REST APIs'] },
   { title: 'Data & AI', skills: ['Machine Learning', 'Predictive Analytics', 'NLP', 'Pandas', 'NumPy', 'Scikit-learn'] },
   { title: 'Databases & Tools', skills: ['MongoDB', 'SQL databases', 'Git', 'GitHub', 'VS Code', 'Vercel', 'Render'] },
 ]
 
+export const learningSkills = ['TypeScript', 'AI engineering', 'Advanced NLP']
+
+export const journey = [
+  { date: '2024 — 2029', label: 'Currently studying', title: 'Integrated M.Sc. at CIT', detail: 'Decision and Computing Sciences at Coimbatore Institute of Technology. Currently in my third year.' },
+  { date: 'Along the way', label: 'Building', title: 'From concepts to projects', detail: 'Exploring software development, machine learning and AI through personal and collaborative projects.' },
+  { date: '2025', label: 'Taking part', title: 'Hackathons & campus tech', detail: 'Participated in Melinia Hackathon, IEEE Project Expo, and other hackathons, ideathons and technical workshops.' },
+  { date: 'Now', label: 'Looking ahead', title: 'Open to internships', detail: 'Preparing for opportunities to learn, contribute and collaborate with thoughtful teams.' },
+]
+
+export const achievements = [
+  { eyebrow: 'HACKATHON · 2025', title: 'Melinia Hackathon', detail: 'Final 16 teams.' },
+  { eyebrow: 'PROJECT EXPO', title: 'IEEE Project Expo', detail: 'Participation.' },
+]
+
+export const campusInvolvement = [
+  { eyebrow: 'STUDENT DEVELOPERS CELL', title: 'Video Editor', detail: 'Campus involvement.' },
+  { eyebrow: 'LEARNING & PARTICIPATION', title: 'Hackathons & workshops', detail: 'Participating in hackathons, ideathons and technical workshops.' },
+]
+
+export const creativePieces = [
+  { title: 'Light studies', category: 'Photography', tone: 'creative-blue' },
+  { title: 'Frames in motion', category: 'Video', tone: 'creative-pink' },
+  { title: 'Digital explorations', category: 'Design', tone: 'creative-violet' },
+  { title: 'Everyday details', category: 'Photography', tone: 'creative-green' },
+]
+
 export const navItems = [
-  ['About', 'about'], ['Skills', 'skills'], ['Projects', 'projects'], ['Journey', 'journey'],
-  ['Highlights', 'highlights'], ['Creative', 'creative'], ['Journal', 'journal'], ['Contact', 'contact'],
+  ['Home', 'home'], ['About', 'about'], ['Skills', 'skills'], ['Projects', 'projects'], ['Journey', 'journey'],
+  ['Achievements', 'achievements'], ['Creative Corner', 'creative'], ['Blog', 'journal'], ['Contact', 'contact'],
 ] as const
