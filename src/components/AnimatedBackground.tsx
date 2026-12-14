@@ -6,6 +6,13 @@ const particles = Array.from({ length: 30 }, (_, index) => ({
   duration: 3 + index % 5,
 }))
 
+const networkNodes = [
+  [80, 170], [230, 105], [345, 225], [470, 125], [610, 205], [760, 115], [900, 225], [1060, 120], [1230, 205], [1370, 110],
+  [150, 440], [320, 355], [500, 475], [680, 360], [860, 480], [1030, 365], [1200, 470], [1370, 370],
+  [70, 700], [250, 610], [430, 755], [620, 625], [800, 760], [990, 625], [1170, 750], [1370, 635],
+]
+const networkLinks = [[0, 1], [1, 2], [2, 3], [3, 4], [4, 5], [5, 6], [6, 7], [7, 8], [8, 9], [0, 10], [1, 11], [2, 11], [2, 12], [3, 12], [4, 12], [4, 13], [5, 13], [6, 13], [6, 14], [7, 14], [7, 15], [8, 15], [8, 16], [9, 17], [10, 11], [11, 12], [12, 13], [13, 14], [14, 15], [15, 16], [16, 17], [10, 18], [11, 19], [12, 19], [12, 20], [13, 20], [13, 21], [14, 21], [14, 22], [15, 22], [15, 23], [16, 23], [16, 24], [17, 25], [18, 19], [19, 20], [20, 21], [21, 22], [22, 23], [23, 24], [24, 25]]
+
 export function AnimatedBackground() {
   const [spot, setSpot] = useState({ x: 55, y: 25 })
 
@@ -35,6 +42,15 @@ export function AnimatedBackground() {
       <i />
       <i />
       <i />
+      <svg className="neural-network" viewBox="0 0 1440 900" preserveAspectRatio="none">
+        {networkLinks.map(([from, to], index) => {
+          const start = networkNodes[from]
+          const end = networkNodes[to]
+          return <line key={index} className="network-link" x1={start[0]} y1={start[1]} x2={end[0]} y2={end[1]} style={{ '--link-delay': (index % 9) * -0.7 + 's' } as CSSProperties} />
+        })}
+        {networkNodes.map(([x, y], index) => <circle key={index} className="network-node" cx={x} cy={y} r={index % 5 === 0 ? 2.6 : 1.8} style={{ '--node-delay': (index % 8) * -0.6 + 's' } as CSSProperties} />)}
+      </svg>
+      <div className="cosmic-trails"><i /><i /><i /></div>
       <div className="stars">
         {particles.map((particle, index) => (
           <b
