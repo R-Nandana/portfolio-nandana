@@ -42,6 +42,16 @@ export function AnimatedBackground() {
       <i />
       <i />
       <i />
+      <svg className="aurora-ribbons" viewBox="0 0 1440 900" preserveAspectRatio="none">
+        <defs>
+          <linearGradient id="ribbon-cyan-gradient" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stopColor="var(--ribbon-cyan)" stopOpacity=".78" /><stop offset="50%" stopColor="var(--ribbon-cyan)" /><stop offset="100%" stopColor="var(--ribbon-cyan)" stopOpacity=".3" /></linearGradient>
+          <linearGradient id="ribbon-violet-gradient" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stopColor="var(--ribbon-violet)" stopOpacity=".7" /><stop offset="55%" stopColor="var(--ribbon-violet)" /><stop offset="100%" stopColor="var(--ribbon-violet)" stopOpacity=".48" /></linearGradient>
+          <linearGradient id="ribbon-nebula-gradient" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stopColor="var(--ribbon-cyan)" stopOpacity="0" /><stop offset="40%" stopColor="var(--ribbon-cyan)" stopOpacity=".45" /><stop offset="100%" stopColor="var(--ribbon-violet)" stopOpacity=".1" /></linearGradient>
+        </defs>
+        <g className="nebula-ribbon"><path d="M -80 760 C 210 675, 430 835, 710 755 S 1190 685, 1520 790" stroke="url(#ribbon-nebula-gradient)" /></g>
+        <g className="cyan-ribbon"><path className="ribbon-halo" d="M -80 475 C 330 445, 850 490, 1520 650" /><path className="ribbon-core" d="M -80 475 C 330 445, 850 490, 1520 650" /></g>
+        <g className="violet-ribbon"><path className="ribbon-halo" d="M -80 585 C 380 535, 920 390, 1520 375" /><path className="ribbon-core" d="M -80 585 C 380 535, 920 390, 1520 375" /></g>
+      </svg>
       <svg className="neural-network" viewBox="0 0 1440 900" preserveAspectRatio="none">
         {networkLinks.map(([from, to], index) => {
           const start = networkNodes[from]
