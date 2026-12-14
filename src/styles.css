@@ -18,7 +18,7 @@ button{color:inherit}
 .ambient>i:nth-child(1){left:-13%;top:-16%;background:radial-gradient(circle,#1d74a9,transparent 70%)}
 .ambient>i:nth-child(2){right:-14%;top:15%;background:radial-gradient(circle,#6927a1,transparent 70%);animation-delay:-8s}
 .ambient>i:nth-child(3){left:30%;bottom:-35%;background:radial-gradient(circle,#792d68,transparent 72%);animation-delay:-14s}
-.stars{position:absolute;inset:0}.stars b{position:absolute;width:2px;height:2px;left:calc(mod(var(--i)*43,97)*1%);top:calc(mod(var(--i)*67,91)*1%);border-radius:50%;background:#b7d8ff;opacity:.38;animation:twinkle calc(3s + mod(var(--i),5)*1s) ease-in-out infinite alternate;animation-delay:calc(var(--i)*-.23s)}
+.stars{position:absolute;inset:0}.stars b{position:absolute;width:2px;height:2px;left:calc(var(--i)*3.23%);top:calc(var(--i)*3.03%);border-radius:50%;background:#b7d8ff;opacity:.38;animation:twinkle 5s ease-in-out infinite alternate;animation-delay:calc(var(--i)*-.23s)}
 .scroll-progress{position:fixed;z-index:30;top:0;left:0;height:2px;background:linear-gradient(90deg,var(--blue),var(--violet),var(--pink));transition:width .1s linear}
 .topbar{position:fixed;z-index:20;top:0;left:0;right:0;height:78px;padding:0 max(5.5vw,24px);display:flex;align-items:center;gap:36px;border-bottom:1px solid transparent;transition:background .25s,border-color .25s,backdrop-filter .25s}
 .topbar.is-scrolled{background:var(--header);backdrop-filter:blur(18px);border-color:var(--line)}
