@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#122b42"/><stop offset="1" stop-color="#1d3450"/></linearGradient><linearGradient id="map" x2="1" y2="1"><stop stop-color="#263c53"/><stop offset="1" stop-color="#203850"/></linearGradient></defs>
+  <rect width="960" height="600" fill="url(#bg)"/>
+  <circle cx="174" cy="470" r="180" fill="#45b8ba" opacity=".08"/>
+  <rect x="92" y="66" width="776" height="468" rx="18" fill="#f5f8fb"/>
+  <path d="M92 84a18 18 0 0 1 18-18h740a18 18 0 0 1 18 18v52H92z" fill="#fff"/>
+  <text x="125" y="105" fill="#23374c" font-family="Arial,sans-serif" font-size="19" font-weight="700">CivicSence <tspan fill="#33a8a5">AI</tspan></text>
+  <text x="636" y="102" fill="#718195" font-family="Arial,sans-serif" font-size="11">COMPLAINT INTELLIGENCE</text>
+  <rect x="122" y="158" width="340" height="335" rx="12" fill="url(#map)"/>
+  <path d="M125 231 452 206M125 301l330 36M125 410l330-45M205 160l-18 330M318 160l39 330" stroke="#577187" stroke-width="7" opacity=".48"/>
+  <path d="M131 261 441 283M133 380l304 31M243 164l-15 325M397 163l-26 327" stroke="#8aa4b5" stroke-width="2" opacity=".7"/>
+  <circle cx="214" cy="251" r="19" fill="#ee786f" opacity=".2"/><circle cx="214" cy="251" r="7" fill="#eb756e"/>
+  <circle cx="345" cy="343" r="24" fill="#f2a654" opacity=".2"/><circle cx="345" cy="343" r="8" fill="#eda24e"/>
+  <circle cx="272" cy="415" r="20" fill="#4fc5a7" opacity=".2"/><circle cx="272" cy="415" r="7" fill="#48b99a"/>
+  <rect x="479" y="158" width="359" height="58" rx="10" fill="#edf3f6"/>
+  <circle cx="505" cy="187" r="10" fill="#d9e7eb"/><path d="m512 194 8 8" stroke="#728699" stroke-width="2"/>
+  <text x="529" y="191" fill="#8291a1" font-family="Arial,sans-serif" font-size="12">Search complaints, places, or topics</text>
+  <text x="481" y="249" fill="#33495d" font-family="Arial,sans-serif" font-size="14" font-weight="700">Recent reports</text>
+  <rect x="479" y="263" width="359" height="69" rx="9" fill="#fff" stroke="#e3e9ed"/>
+  <circle cx="502" cy="297" r="7" fill="#ee786f"/><text x="522" y="291" fill="#33495d" font-family="Arial,sans-serif" font-size="12" font-weight="700">Streetlight outage</text><text x="522" y="311" fill="#8291a1" font-family="Arial,sans-serif" font-size="10">North block  ·  Street lighting</text><rect x="753" y="282" width="65" height="22" rx="11" fill="#ffede9"/><text x="767" y="297" fill="#b85d55" font-family="Arial,sans-serif" font-size="9">OPEN</text>
+  <rect x="479" y="343" width="359" height="69" rx="9" fill="#fff" stroke="#e3e9ed"/>
+  <circle cx="502" cy="377" r="7" fill="#eda24e"/><text x="522" y="371" fill="#33495d" font-family="Arial,sans-serif" font-size="12" font-weight="700">Road surface damage</text><text x="522" y="391" fill="#8291a1" font-family="Arial,sans-serif" font-size="10">Market road  ·  Infrastructure</text><rect x="741" y="362" width="77" height="22" rx="11" fill="#fff4df"/><text x="752" y="377" fill="#ad7932" font-family="Arial,sans-serif" font-size="9">REVIEWING</text>
+  <rect x="479" y="423" width="359" height="69" rx="9" fill="#fff" stroke="#e3e9ed"/>
+  <circle cx="502" cy="457" r="7" fill="#48b99a"/><text x="522" y="451" fill="#33495d" font-family="Arial,sans-serif" font-size="12" font-weight="700">Waste collection delay</text><text x="522" y="471" fill="#8291a1" font-family="Arial,sans-serif" font-size="10">Ward 6  ·  Sanitation</text><rect x="755" y="442" width="63" height="22" rx="11" fill="#e4f6ef"/><text x="767" y="457" fill="#40896f" font-family="Arial,sans-serif" font-size="9">TRACKED</text>
+</svg>
